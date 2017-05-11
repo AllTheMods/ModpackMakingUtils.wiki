@@ -1,4 +1,5 @@
 **ArmorPlus**
+
 `mods.armorplus.addRecipe(<ouput>, <input>, <experience>)`
 
 **[Practical Logistics](https://github.com/SonarSonic/Practical-Logistics/wiki/Integration)**
