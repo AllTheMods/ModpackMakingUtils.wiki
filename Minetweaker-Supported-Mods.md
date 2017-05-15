@@ -1,3 +1,5 @@
+#1.10.2
+
 **ArmorPlus**
 
 `mods.armorplus.addRecipe(<ouput>, <input>, <experience>)`
@@ -10,3 +12,6 @@
 `mods.logistics.hammer.removeRecipe(<ore:oreSapphire>);`
 
 **[Actually Additions](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:Actually_Additions_Support_1.10.2)**
+
+
+**[Tinker's Construct](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:TConstruct_Support_1.10.2)**
