@@ -8,3 +8,5 @@
 `mods.logistics.hammer.addRecipe(<minecraft:grass>, <minecraft:stick>);`
 `mods.logistics.hammer.addRecipe(<ore:stone>, <Calculator:SmallStone>);`
 `mods.logistics.hammer.removeRecipe(<ore:oreSapphire>);`
+
+**[Actually Additions](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:Actually_Additions_Support_1.10.2)**
