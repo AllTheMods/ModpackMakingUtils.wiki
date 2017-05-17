@@ -17,3 +17,6 @@
 ## **[Tinker's Construct](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:TConstruct_Support_1.10.2)**
 
 ## [Blood Magic](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:Blood_Magic_Support_1.10.2)
+
+
+## [Tinkers Construct](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:TConstruct_Support_1.10.2)
