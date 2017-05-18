@@ -20,3 +20,5 @@
 
 
 ## [Tinkers Construct](http://minetweaker3.powerofbytes.com/wiki/ModTweaker:TConstruct_Support_1.10.2)
+
+## [Abyssal Craft](https://github.com/Shinoow/AbyssalCraft-Integration/wiki/MineTweaker-methods)
