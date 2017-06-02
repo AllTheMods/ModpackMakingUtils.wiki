@@ -4,6 +4,26 @@
 
 `mods.armorplus.addRecipe(<ouput>, <input>, <experience>)`
 
+`mods.armorplus.Workbench.addShaped`
+
+`mods.armorplus.Workbench.addShapeless`
+
+`mods.armorplus.Workbench.remove`
+
+
+`mods.armorplus.HighTechBench.addShaped`
+
+`mods.armorplus.HighTechBench.addShapeless`
+
+`mods.armorplus.HighTechBench.remove`
+
+
+`mods.armorplus.UltiTechBench.addShaped`
+
+`mods.armorplus.UltiTechBench.addShapeless`
+
+`mods.armorplus.UltiTechBench.remove`
+
 ## **[Practical Logistics](https://github.com/SonarSonic/Practical-Logistics/wiki/Integration)**
 
 `mods.logistics.hammer.addRecipe(<minecraft:grass>, <minecraft:stick>);`
